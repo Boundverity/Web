@@ -139,7 +139,7 @@ footer .foot-contact a { color: var(--ink); text-decoration: none; }
 footer .foot-contact a:hover { color: var(--accent); }
 footer .social { align-items: center; }
 
-/* Contact: three ways in, call agenda, enquiry form */
+/* Contact enquiry form */
 .doors { margin-top: 36px; }
 .doors .pill { margin-top: 20px; }
 .doors .link { margin-top: 20px; }
@@ -163,6 +163,9 @@ footer .social { align-items: center; }
 .form .hint { font-size: 13px; color: var(--muted); margin-top: 6px; }
 .form .check { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; }
 .form .check input { margin-top: 4px; width: 18px; height: 18px; flex: none; accent-color: var(--accent); }
+.form .options { display: grid; gap: 10px; }
+.form fieldset { border: 0; padding: 0; margin: 0; }
+.form legend.lbl { padding: 0; }
 .form button.pill { border: 0; cursor: pointer; font-family: inherit; }
 .form button.pill[disabled] { opacity: 0.6; cursor: wait; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
@@ -291,98 +294,76 @@ footer .social a { width: 36px; height: 36px; }
     <section class="row contact" id="contact">
       <p class="label">Contact</p>
       <div>
-        <h2>Message us to discuss your AI adoption, automation and security requirements.</h2>
-        <p class="intro">We are currently developing our service offering and welcome conversations with business leaders, security professionals, IT teams and organisations exploring AI adoption or research collaboration.</p>
-
-        <div class="cols doors">
-          <div data-anim>
-            <span class="label n">Ready to talk</span>
-            <h3>Book an intro call</h3>
-            <p>A free 20-minute conversation to understand what you are planning and whether we can help.</p>
-            <a class="pill" href="https://cal.com/boundverity/30min" target="_blank" rel="noopener noreferrer">Pick a time <span aria-hidden="true">→</span></a>
-          </div>
-          <div data-anim>
-            <span class="label n">Still exploring</span>
-            <h3>See how we work</h3>
-            <p>Read about our services and approach first, and get in touch when it suits you.</p>
-            <a class="link" href="#services">Our services <span aria-hidden="true">→</span></a>
-          </div>
-          <div data-anim>
-            <span class="label n">Prefer to write</span>
-            <h3>Send us a message</h3>
-            <p>Tell us a little about your situation and we will reply with a suggested next step.</p>
-            <a class="link" href="#enquiry">Open the form <span aria-hidden="true">→</span></a>
-          </div>
-        </div>
-
-        <div class="agenda" data-anim>
-          <h3>What we will cover on the call</h3>
-          <ul>
-            <li>The AI tools or agents you use, or plan to introduce, and what you want them to do</li>
-            <li>What they would access: internal documents, business applications, actions on behalf of staff</li>
-            <li>Your main risk, policy or regulatory concerns</li>
-            <li>Whether we are the right fit, and a sensible next step</li>
-          </ul>
-          <p class="meta">There is no obligation. We reply to messages within two working days. Please do not share architecture diagrams, credentials, client data or personal data at this stage.</p>
-        </div>
-
         <div class="enquiry" id="enquiry">
-          <h3>Send us a message</h3>
-          <p>A few details help us point you to the right conversation.</p>
+          <h3>Book your free consultation</h3>
+          <p>Tell us a little about your business, how you currently operate and what you’d like to achieve. This will help us understand your needs and prepare a personalised consultation.</p>
+          <p>Not sure how AI could benefit your business? We’ll help you explore your existing processes and identify opportunities to save time, reduce costs, improve security and increase efficiency.</p>
+          <p class="hint">Estimated completion time: 2 minutes. No technical knowledge required.</p>
           <form class="form" id="enquiry-form" action="https://api.web3forms.com/submit" method="POST">
-            <input type="hidden" name="access_key" value="REPLACE-WITH-YOUR-WEB3FORMS-ACCESS-KEY">
-            <input type="hidden" name="subject" value="New enquiry from the Boundverity website">
+            <input type="hidden" name="access_key" value="13677875-f515-4ed4-9920-00caab64420b">
+            <input type="hidden" name="subject" value="New consultation enquiry from the Boundverity website">
             <input type="hidden" name="from_name" value="Boundverity website">
+            <input type="hidden" name="redirect" value="https://cal.com/boundverity/30min">
             <div class="hp" aria-hidden="true"><label>Leave this box unticked <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
 
             <div>
-              <label class="lbl" for="f-name">Name *</label>
+              <label class="lbl" for="f-name">Full name *</label>
               <input type="text" id="f-name" name="name" autocomplete="name" required>
             </div>
             <div>
-              <label class="lbl" for="f-email">Work email *</label>
+              <label class="lbl" for="f-email">Email address *</label>
               <input type="email" id="f-email" name="email" autocomplete="email" required>
             </div>
             <div>
-              <label class="lbl" for="f-org">Organisation *</label>
+              <label class="lbl" for="f-org">Business or organisation name *</label>
               <input type="text" id="f-org" name="organisation" autocomplete="organization" required>
             </div>
-            <div>
-              <label class="lbl" for="f-role">Role</label>
-              <input type="text" id="f-role" name="role" autocomplete="organization-title">
-            </div>
-            <div>
-              <label class="lbl" for="f-area">What are you interested in? *</label>
-              <select id="f-area" name="interest" required>
-                <option value="" selected disabled>Select…</option>
-                <option>AI adoption and workflow automation</option>
-                <option>AI security assessment</option>
-                <option>Secure integration</option>
-                <option>Governance and assurance</option>
-                <option>Research collaboration</option>
-                <option>Not sure yet</option>
-              </select>
-            </div>
-            <div>
-              <label class="lbl" for="f-stage">Where are you with AI? *</label>
-              <select id="f-stage" name="stage" required>
-                <option value="" selected disabled>Select…</option>
-                <option>Exploring ideas</option>
-                <option>Planning a pilot or rollout</option>
-                <option>Already live in production</option>
-                <option>Reviewing an existing deployment</option>
-              </select>
+            <div class="full">
+              <label class="lbl" for="f-site">Business website or Instagram page *</label>
+              <input type="text" id="f-site" name="website_or_instagram" placeholder="www.yourbusiness.com or instagram.com/yourbusiness" required>
             </div>
             <div class="full">
-              <label class="lbl" for="f-msg">What are you looking to do? *</label>
-              <textarea id="f-msg" name="message" required aria-describedby="f-msg-hint"></textarea>
-              <p class="hint" id="f-msg-hint">For example: which tools, what they would access, and what is prompting this. Please do not include credentials, client data, personal data or system diagrams.</p>
+              <label class="lbl" for="f-business">Tell us about your business *</label>
+              <textarea id="f-business" name="business_description" required placeholder="What you do, your industry, products or services, and who your customers are."></textarea>
             </div>
             <div class="full">
-              <label class="check"><input type="checkbox" name="consent" value="yes" required><span>I agree that Boundverity may use these details to reply to my enquiry. *</span></label>
+              <fieldset id="support-options">
+                <legend class="lbl">How can we support your business? * <span class="hint">Select all that apply.</span></legend>
+                <div class="options">
+                  <label class="check"><input type="checkbox" name="support[]" value="Identifying AI and automation opportunities"><span>Identifying AI and automation opportunities within my business</span></label>
+                  <label class="check"><input type="checkbox" name="support[]" value="AI tools and agents"><span>AI tools and AI agent integration</span></label>
+                  <label class="check"><input type="checkbox" name="support[]" value="Process automation"><span>Business process and workflow automation</span></label>
+                  <label class="check"><input type="checkbox" name="support[]" value="App integration"><span>Connecting existing apps, software and systems</span></label>
+                  <label class="check"><input type="checkbox" name="support[]" value="Customer service"><span>Improving customer service and communication</span></label>
+                  <label class="check"><input type="checkbox" name="support[]" value="Efficiency and costs"><span>Improving operational efficiency and reducing costs</span></label>
+                  <label class="check"><input type="checkbox" name="support[]" value="Cybersecurity"><span>Cybersecurity assessments and risk management</span></label>
+                  <label class="check"><input type="checkbox" name="support[]" value="AI security"><span>AI security testing and assurance</span></label>
+                  <label class="check"><input type="checkbox" name="support[]" value="Governance"><span>AI governance and regulatory compliance support</span></label>
+                  <label class="check"><input type="checkbox" name="support[]" value="Training"><span>AI and cybersecurity staff training</span></label>
+                  <label class="check"><input type="checkbox" name="support[]" value="Custom solutions"><span>Custom technology solutions</span></label>
+                  <label class="check"><input type="checkbox" name="support[]" value="Assess current processes"><span>I’m not sure how AI could benefit my business — I’d like Boundverity to assess my current processes and identify potential opportunities.</span></label>
+                  <label class="check"><input type="checkbox" id="f-other-check" name="support[]" value="Other"><span>Other (please specify)</span></label>
+                </div>
+                <input type="text" id="f-other" name="support_other" aria-label="Other support needed" placeholder="Please specify" hidden>
+                <p class="hint" id="support-hint">Choose at least one option.</p>
+              </fieldset>
             </div>
             <div class="full">
-              <button class="pill" type="submit" id="f-submit">Send message <span aria-hidden="true">→</span></button>
+              <label class="lbl" for="f-tools">Which tools, apps and software does your business use on a daily basis? *</label>
+              <textarea id="f-tools" name="tools_and_processes" required placeholder="List the platforms you use and what you use each for, including industry software, internal systems or manual processes."></textarea>
+              <p class="hint">For example: Instagram for marketing, WhatsApp Business for enquiries, Excel for bookings, Google Calendar for appointments, Canva for content and QuickBooks for invoicing.</p>
+            </div>
+            <div class="full">
+              <label class="lbl" for="f-msg">What challenges are you facing, and what would you like to achieve? *</label>
+              <textarea id="f-msg" name="message" required placeholder="Describe repetitive tasks, time-consuming activities, operational challenges, security concerns or ideas you’d like to explore."></textarea>
+              <p class="hint">Where possible, explain how you manage these activities now and what you’d like to improve.</p>
+            </div>
+            <div class="full"><p class="hint">Before you submit: please do not include passwords, login credentials, sensitive customer information or confidential business documents. Your information will be used to understand your requirements and prepare for your consultation. See our <a href="privacy.html">Privacy Policy</a>.</p></div>
+            <div class="full">
+              <label class="check"><input type="checkbox" name="consent" value="yes" required><span>I agree that Boundverity may use these details to prepare for and follow up on my consultation. *</span></label>
+            </div>
+            <div class="full">
+              <button class="pill" type="submit" id="f-submit">Continue to book your free consultation <span aria-hidden="true">→</span></button>
               <p class="form-msg" id="f-msg-out" role="status" aria-live="polite"></p>
             </div>
           </form>
@@ -498,20 +479,39 @@ footer .social a { width: 36px; height: 36px; }
   if (!form) return;
   var out = document.getElementById('f-msg-out');
   var btn = document.getElementById('f-submit');
+  var support = document.getElementById('support-options');
+  var supportChecks = support.querySelectorAll('input[name="support[]"]');
+  var otherCheck = document.getElementById('f-other-check');
+  var otherInput = document.getElementById('f-other');
+  otherCheck.addEventListener('change', function () {
+    otherInput.hidden = !otherCheck.checked;
+    otherInput.required = otherCheck.checked;
+    if (!otherCheck.checked) otherInput.value = '';
+  });
   function say(text, cls) { out.textContent = text; out.className = 'form-msg ' + (cls || ''); }
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    if (!Array.prototype.some.call(supportChecks, function (check) { return check.checked; })) {
+      say('Please choose at least one support option.', 'err');
+      supportChecks[0].focus();
+      return;
+    }
     if (form.access_key.value.indexOf('REPLACE-WITH') === 0) {
-      say('The form is not connected yet. Please email boundverity@gmail.com instead.', 'err');
+      say('The enquiry form is not connected yet. Please email boundverity@gmail.com; the booking link will be shared after your enquiry.', 'err');
       return;
     }
     btn.disabled = true; say('Sending…');
     var data = {};
-    new FormData(form).forEach(function (v, k) { data[k] = v; });
+    new FormData(form).forEach(function (v, k) {
+      if (Object.prototype.hasOwnProperty.call(data, k)) {
+        if (!Array.isArray(data[k])) data[k] = [data[k]];
+        data[k].push(v);
+      } else data[k] = v;
+    });
     fetch(form.action, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
       .then(function (r) { return r.json(); })
       .then(function (j) {
-        if (j && j.success) { form.reset(); say('Thank you. We have your message and will reply within two working days.', 'ok'); }
+        if (j && j.success) { say('Thanks. Your details have been sent. Taking you to the calendar to choose a consultation time…', 'ok'); window.location.href = 'https://cal.com/boundverity/30min'; }
         else { say('Sorry, that did not send. Please email boundverity@gmail.com instead.', 'err'); }
       })
       .catch(function () { say('Sorry, that did not send. Please email boundverity@gmail.com instead.', 'err'); })
