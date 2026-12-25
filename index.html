@@ -3,8 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Boundverity | AI security, integration and governance consulting</title>
-<meta name="description" content="Boundverity Technologies Ltd is a UK company developing specialist consulting in AI adoption, AI security, secure integration and governance.">
+<title>Boundverity | AI, automation and cybersecurity consulting for UK businesses</title>
+<meta name="description" content="Boundverity helps small and medium-sized UK businesses use AI and automation to save time, and keep their data and systems secure. Book a free consultation.">
+<link rel="canonical" href="https://boundverity.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Boundverity">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://boundverity.com/">
+<meta property="og:title" content="Boundverity | AI, automation and cybersecurity consulting for UK businesses">
+<meta property="og:description" content="Boundverity helps small and medium-sized UK businesses use AI and automation to save time, and keep their data and systems secure. Book a free consultation.">
+<meta property="og:image" content="https://boundverity.com/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Boundverity. Put AI to work in your business, safely.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Boundverity",
+  "legalName": "Boundverity Technologies Ltd",
+  "url": "https://boundverity.com/",
+  "logo": "https://boundverity.com/logo.png",
+  "image": "https://boundverity.com/social-card.png",
+  "description": "AI, automation and cybersecurity consulting for small and medium-sized UK businesses.",
+  "email": "boundverity@gmail.com",
+  "telephone": "+447386163333",
+  "address": { "@type": "PostalAddress", "addressLocality": "Gateshead", "addressCountry": "GB" },
+  "areaServed": "GB",
+  "sameAs": [
+    "https://www.instagram.com/boundverity/",
+    "https://www.linkedin.com/company/boundverity/",
+    "https://www.tiktok.com/@boundverity",
+    "https://github.com/Boundverity"
+  ]
+}
+</script>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
@@ -17,6 +51,7 @@
 :root {
   --accent: #EA580C;
   --accent-deep: #B53C00;
+  --accent-dark: #8F2F00;
   --ink: #0A0A0A;
   --body: #525252;
   --muted: #737373;
@@ -67,32 +102,27 @@ p { margin: 0; }
 .nav { display: flex; gap: 32px; }
 .nav a { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: var(--muted); font-weight: 400; transition: color 150ms ease; }
 .nav a:hover { color: var(--ink); }
+.menu-btn { display: none; }
 .pill {
-  display: inline-flex; align-items: center; gap: 10px; background: var(--accent); color: #fff;
+  display: inline-flex; align-items: center; gap: 10px; background: var(--accent-deep); color: #fff;
   font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 400;
   text-decoration: none; padding: 11px 20px; border-radius: 9999px; transition: background 150ms ease;
 }
-.pill:hover { background: var(--accent-deep); }
+.pill:hover { background: var(--accent-dark); }
 
 /* Hero */
-.hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 32px; padding-block: 24px 64px; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 48px; align-items: center; padding-block: 24px 64px; }
 .panel {
-  position: relative; overflow: hidden; aspect-ratio: 1.12 / 1; min-height: 360px;
+  position: relative; overflow: hidden; aspect-ratio: 1.12 / 1;
   background: linear-gradient(to bottom, var(--panel-top) 0%, var(--panel-mid) 45%, var(--panel-low) 78%, #fff 100%);
 }
 .panel canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.panel .kicker { position: absolute; left: 32px; top: 32px; right: 32px; color: #fff; font-family: var(--serif); font-weight: 300; font-size: 36px; line-height: 40px; letter-spacing: -0.025em; max-width: 12em; }
-.card {
-  position: absolute; left: 0; bottom: 0; width: min(58%, 460px); background: #fff; padding: 24px 24px 8px 0;
-}
-.card .label { display: block; margin-bottom: 20px; }
-.card h2 { font-size: 36px; line-height: 40px; }
-.side { display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-width: 0; }
-.side h1 { font-size: 36px; line-height: 40px; }
-.side .lead { margin-top: 28px; max-width: 34em; }
+.side { min-width: 0; }
+.side h1 { font-size: clamp(38px, 5vw, 64px); line-height: 1.05; }
+.side .lead { margin-top: 24px; max-width: 32em; font-size: 18px; }
+.side .pill { margin-top: 32px; padding: 14px 24px; }
 .link { display: inline-flex; gap: 10px; align-items: center; margin-top: 24px; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--muted); padding-bottom: 4px; font-size: 14px; font-weight: 400; transition: color 150ms ease, border-color 150ms ease; }
-.link:hover { color: var(--accent); border-color: var(--accent); }
-.side .label { max-width: 22em; }
+.link:hover { color: var(--accent-deep); border-color: var(--accent-deep); }
 
 /* Content rows */
 section.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 32px; padding-block: 56px; border-top: 1px solid var(--line); scroll-margin-top: 8px; }
@@ -104,6 +134,11 @@ section.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr
 .cols h3 { font-size: 22px; line-height: 28px; letter-spacing: -0.015em; margin-bottom: 10px; }
 .cols .n { display: block; margin-bottom: 12px; }
 .cols > div { border-top: 1px solid var(--ink); padding-top: 18px; min-width: 0; }
+.cols ul { margin: 14px 0 0; padding-left: 18px; }
+.cols li { margin-top: 4px; }
+.cols .for { margin-top: 14px; }
+.cols .for strong, .terms-note strong { font-weight: 500; color: var(--ink); }
+.terms-note { background: #FAF7F5; padding: 24px 28px; margin-top: 40px; max-width: 46em; }
 
 dl.parts { margin: 40px 0 0; display: grid; gap: 0; }
 dl.parts > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 24px; padding-block: 16px; border-top: 1px solid var(--line); }
@@ -136,7 +171,7 @@ footer .foot-links a:hover, footer p a:hover { color: var(--ink); }
 footer .foot-legal { flex-basis: 100%; max-width: none; }
 footer .foot-contact { flex-basis: 100%; max-width: none; }
 footer .foot-contact a { color: var(--ink); text-decoration: none; }
-footer .foot-contact a:hover { color: var(--accent); }
+footer .foot-contact a:hover { color: var(--accent-deep); }
 footer .social { align-items: center; }
 
 /* Contact enquiry form */
@@ -148,12 +183,12 @@ footer .social { align-items: center; }
 .agenda ul { margin: 0; padding-left: 18px; }
 .agenda li { margin-top: 6px; }
 .agenda .meta { margin-top: 16px; color: var(--muted); font-size: 13px; }
-.enquiry { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); scroll-margin-top: 8px; }
+.enquiry { scroll-margin-top: 8px; }
 .enquiry h3 { font-size: 26px; line-height: 30px; letter-spacing: -0.02em; }
 .enquiry > p { margin-top: 12px; max-width: 40em; }
 .form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 32px; margin-top: 32px; max-width: 46em; }
 .form .full { grid-column: 1 / -1; }
-.form label.lbl { display: block; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-weight: 400; margin-bottom: 6px; }
+.form .lbl { display: block; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-weight: 400; margin-bottom: 6px; }
 .form input[type=text], .form input[type=email], .form select, .form textarea {
   width: 100%; font: inherit; font-size: 16px; color: var(--ink); background: transparent;
   border: 0; border-bottom: 1px solid #A3A3A3; border-radius: 0; padding: 8px 0; min-height: 44px;
@@ -165,7 +200,8 @@ footer .social { align-items: center; }
 .form .check input { margin-top: 4px; width: 18px; height: 18px; flex: none; accent-color: var(--accent); }
 .form .options { display: grid; gap: 10px; }
 .form fieldset { border: 0; padding: 0; margin: 0; }
-.form legend.lbl { padding: 0; }
+.form legend.lbl { padding: 0; margin-bottom: 12px; }
+.form legend .hint { letter-spacing: normal; text-transform: none; font-weight: 300; }
 .form button.pill { border: 0; cursor: pointer; font-family: inherit; }
 .form button.pill[disabled] { opacity: 0.6; cursor: wait; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
@@ -177,7 +213,7 @@ footer .social { align-items: center; }
 /* Social icons */
 .social { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; padding: 0; list-style: none; }
 .social a { width: 40px; height: 40px; border: 1px solid #D4D4D4; border-radius: 9999px; display: inline-flex; align-items: center; justify-content: center; color: var(--ink); transition: color 150ms ease, border-color 150ms ease, background 150ms ease; }
-.social a:hover { color: #fff; background: var(--accent); border-color: var(--accent); }
+.social a:hover { color: #fff; background: var(--accent-deep); border-color: var(--accent-deep); }
 .social svg { width: 18px; height: 18px; display: block; }
 footer .social a { width: 36px; height: 36px; }
 
@@ -186,26 +222,36 @@ footer .social a { width: 36px; height: 36px; }
 
 @media (max-width: 960px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
-  .side { order: -1; gap: 28px; }
-  .panel { aspect-ratio: 1 / 1; }
-  .nav { display: none; }
+  .hero { gap: 36px; padding-block: 36px 48px; }
+  .panel { aspect-ratio: 1.6 / 1; }
+  .top { flex-wrap: wrap; }
+  .top .pill { margin-left: auto; }
+  .nav { order: 1; flex-basis: 100%; flex-wrap: wrap; gap: 4px 28px; }
+  .nav a { padding-block: 12px; }
+  .js .menu-btn {
+    display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0;
+    background: none; border: 1px solid #D4D4D4; border-radius: 9999px; color: var(--ink); cursor: pointer;
+  }
+  .js .nav { display: none; }
+  .js .nav.open { display: flex; flex-direction: column; gap: 0; }
+  .js .nav.open a { font-size: 14px; padding-block: 14px; border-top: 1px solid var(--line); }
   section.row { grid-template-columns: minmax(0, 1fr); gap: 16px; padding-block: 44px; }
   .cols, .cols.two { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   dl.parts > div, .contact dl > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
 }
 @media (max-width: 520px) {
   .brand span { font-size: 22px; }
-  .panel .kicker { left: 20px; top: 20px; font-size: 26px; line-height: 30px; }
-  .card { width: 82%; padding-right: 16px; }
-  .card h2 { font-size: 26px; line-height: 30px; }
-  .side h1, .row h2 { font-size: 30px; line-height: 34px; }
+  .row h2 { font-size: 30px; line-height: 34px; }
   .pill { padding: 10px 16px; }
+  .top { gap: 12px; }
 }
+@media (max-width: 359px) { .top .pill { display: none; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   [data-anim] { opacity: 1; transform: none; transition: none; }
 }
 </style>
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <div class="wrap">
@@ -214,79 +260,120 @@ footer .social a { width: 36px; height: 36px; }
       <img src="logo.png" alt="" width="34" height="33">
       <span>Boundverity</span>
     </a>
-    <nav class="nav" aria-label="Main">
+    <nav class="nav" id="main-nav" aria-label="Main">
+      <a href="#focus">Who we help</a>
       <a href="#services">Services</a>
       <a href="#approach">Approach</a>
       <a href="#contact">Contact</a>
     </nav>
     <a class="pill" href="#contact">Contact <span aria-hidden="true">→</span></a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
   </header>
 
   <main id="top">
     <div class="hero">
-      <div class="panel">
-        <canvas id="field" aria-hidden="true"></canvas>
-        <div class="kicker" data-anim>AI adoption, security and governance consulting</div>
-        <div class="card" data-anim>
-          <span class="label">Gateshead · United Kingdom</span>
-          <h2>Introduce AI agents and tools with the right controls in place.</h2>
-        </div>
+      <div class="side" data-anim>
+        <h1>Put AI to work in your business, safely.</h1>
+        <p class="lead">We help small and medium-sized businesses save time with AI and automation, and keep their data and systems secure.</p>
+        <a class="pill" href="#contact">Book a free consultation <span aria-hidden="true">→</span></a>
       </div>
-      <div class="side">
-        <div data-anim>
-          <h1>Specialist consulting in AI security, secure integration and workflow automation</h1>
-          <p class="lead">Boundverity Technologies Ltd is a UK company developing specialist consulting services in AI security, secure integration, workflow automation and governance.</p>
-          <a class="link" href="#services">See our services <span aria-hidden="true">→</span></a>
-        </div>
-        <p class="label" data-anim>For organisations across industries introducing AI agents and tools into their operations.</p>
-      </div>
+      <div class="panel"><canvas id="field" aria-hidden="true"></canvas></div>
     </div>
 
     <section class="row" id="focus">
-      <p class="label">Who we work with</p>
+      <p class="label">Who we help</p>
       <div>
-        <h2>Organisations introducing AI agents and tools into their operations.</h2>
-        <p class="intro">We focus on organisations across industries looking to introduce AI agents and tools into their operations, including systems that access internal documents, connect to business applications or take actions on behalf of employees.</p>
+        <h2>Small and medium-sized businesses, in any industry.</h2>
+        <p class="intro">You might run on Instagram, WhatsApp and spreadsheets, or on specialist industry software. Either way, you don’t need an IT department or any technical knowledge to work with us. We start with how your business runs today and explain everything in plain English.</p>
       </div>
     </section>
 
     <section class="row" id="services">
       <p class="label">Services</p>
       <div>
-        <h2>Four areas, built around how AI is actually used in your organisation.</h2>
-        <p class="intro">Our services are being developed around four areas.</p>
+        <h2>Six ways we can help.</h2>
+        <p class="intro">Choose one service or combine several. If you’re not sure what you need, the free consultation is the place to start.</p>
         <div class="cols two">
           <div data-anim>
             <span class="label n">01</span>
             <h3>AI adoption and workflow automation</h3>
-            <p>Supporting organisations across industries to identify suitable use cases, integrate AI agents and other AI tools, and introduce automated workflows tailored to their business needs.</p>
+            <p>We find the tasks worth automating, then set up AI tools and workflows that fit how you already work.</p>
+            <ul>
+              <li>A review of your current processes and tools</li>
+              <li>A prioritised list of AI and automation opportunities</li>
+              <li>Setup of AI tools, agents and automated workflows, including for customer enquiries</li>
+            </ul>
+            <p class="for"><strong>Good for:</strong> businesses losing time to repetitive admin, or unsure where AI could help.</p>
           </div>
           <div data-anim>
             <span class="label n">02</span>
-            <h3>AI security assessments</h3>
-            <p>Examining permissions, data access, connected tools, approval controls and failure handling.</p>
+            <h3>Integration and custom solutions</h3>
+            <p>We connect the apps and systems you use every day, and build something tailored when off-the-shelf tools don’t fit.</p>
+            <ul>
+              <li>Connections between your existing apps and software</li>
+              <li>Access limits, human approval steps and activity logs</li>
+              <li>Recovery steps for when something goes wrong</li>
+            </ul>
+            <p class="for"><strong>Good for:</strong> businesses copying information between systems by hand.</p>
           </div>
           <div data-anim>
             <span class="label n">03</span>
-            <h3>Secure integration</h3>
-            <p>Helping organisations design appropriate access restrictions, human oversight, logging and recovery procedures.</p>
+            <h3>AI security assessments</h3>
+            <p>We examine what your AI tools can see and do, and what happens when they get it wrong.</p>
+            <ul>
+              <li>Permissions, data access and connected tools</li>
+              <li>Approval controls and failure handling</li>
+              <li>Clear findings with practical fixes</li>
+            </ul>
+            <p class="for"><strong>Good for:</strong> businesses already using AI tools or agents with company or customer data.</p>
           </div>
           <div data-anim>
             <span class="label n">04</span>
-            <h3>Governance and assurance</h3>
-            <p>Documenting controls, responsibilities and assessment evidence to support applicable regulatory requirements and ongoing review.</p>
+            <h3>Cybersecurity assessments and risk management</h3>
+            <p>We look at how your accounts, devices, software and data are protected, and what to fix first.</p>
+            <ul>
+              <li>A review of your current security controls</li>
+              <li>A prioritised list of risks</li>
+              <li>Practical recommendations in plain English</li>
+            </ul>
+            <p class="for"><strong>Good for:</strong> businesses that want to know where they stand on security.</p>
+          </div>
+          <div data-anim>
+            <span class="label n">05</span>
+            <h3>AI governance and compliance support</h3>
+            <p>We help you set clear rules for using AI and keep the evidence to show you follow them.</p>
+            <ul>
+              <li>AI policies and responsibilities</li>
+              <li>Documented controls and assessment evidence</li>
+              <li>Support with the regulatory requirements that apply to you</li>
+            </ul>
+            <p class="for"><strong>Good for:</strong> businesses whose customers, insurers or regulators ask how they manage AI.</p>
+          </div>
+          <div data-anim>
+            <span class="label n">06</span>
+            <h3>Staff training</h3>
+            <p>We help your team use AI confidently and spot security risks before they cause harm.</p>
+            <ul>
+              <li>Safe, effective use of AI tools at work</li>
+              <li>Everyday cybersecurity awareness</li>
+              <li>Examples based on your own tools and tasks</li>
+            </ul>
+            <p class="for"><strong>Good for:</strong> teams starting to use AI, or due a security refresher.</p>
           </div>
         </div>
+        <p class="terms-note"><strong>Timescales and fees:</strong> these depend on the size of the work. After your free consultation, we agree the scope, timescale and fee with you in writing before anything starts.</p>
       </div>
     </section>
 
     <section class="row" id="approach">
       <p class="label">Our approach</p>
       <div>
-        <h2>Centred on your workflows, policies and risk priorities.</h2>
-        <p class="intro">Our approach centres on the organisation’s own workflows, policies and risk priorities, with clear findings, practical remediation recommendations and explicit assessment limitations.</p>
+        <h2>Built around how your business works.</h2>
+        <p class="intro">We start with your own workflows, policies and priorities. You get clear findings, practical recommendations, and a straight answer about what we did and didn’t check.</p>
         <div class="tags" aria-label="What you can expect">
-          <span>Clear findings</span><span>Practical remediation recommendations</span><span>Explicit assessment limitations</span>
+          <span>Clear findings</span><span>Practical recommendations</span><span>Honest about limits</span>
         </div>
       </div>
     </section>
@@ -386,7 +473,7 @@ footer .social a { width: 36px; height: 36px; }
 <li><a href="https://github.com/Boundverity" target="_blank" rel="noopener noreferrer" aria-label="Boundverity on GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a></li>
 </ul>
 <p class="foot-contact"><a href="mailto:boundverity@gmail.com">boundverity@gmail.com</a><span aria-hidden="true"> · </span><a href="tel:+447386163333">+44 7386 163333</a></p>
-<p class="foot-legal">Boundverity Technologies Ltd · Registered in England and Wales· Gateshead, United Kingdom </p>
+<p class="foot-legal">Boundverity Technologies Ltd · Registered in England and Wales · Gateshead, United Kingdom</p>
 <p>Enquiries are handled under UK data protection law. <a href="privacy.html">Privacy notice</a></p>
 <p>© 2026 Boundverity Technologies Ltd</p>
 </footer>
@@ -471,6 +558,17 @@ footer .social a { width: 36px; height: 36px; }
     });
     requestAnimationFrame(loop);
   }
+})();
+</script>
+<script>
+(function () {
+  var btn = document.querySelector('.menu-btn'), nav = document.getElementById('main-nav');
+  function set(open) { nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); }
+  btn.addEventListener('click', function () { set(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); btn.focus(); }
+  });
 })();
 </script>
 <script>
