@@ -44,7 +44,7 @@ class WebsiteTests(unittest.TestCase):
                     if parts.fragment and target.suffix=='.html':
                         self.assertTrue(html.parse(str(target)).xpath('//*[@id=$id]',id=parts.fragment),f'{path.name}: {href}')
     def test_mobile_and_desktop_layout(self):
-        for width in [320,375,390,768,1024,1440]:
+        for width in [320,375,390,430,431,480,768,1024,1440]:
             page=self.browser.new_page(viewport={'width':width,'height':900}, reduced_motion='reduce')
             errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
             page.goto(self.base)
@@ -52,6 +52,8 @@ class WebsiteTests(unittest.TestCase):
             self.assertFalse(page.evaluate('document.documentElement.scrollWidth > innerWidth'),f'overflow at {width}')
             if width<=950:
                 menu=page.get_by_role('button',name='Menu')
+                brand=page.locator('.header .brand').bounding_box();box=menu.bounding_box()
+                self.assertLess(box['y'],brand['y']+brand['height'],f'menu wrapped below logo at {width}')
                 self.assertTrue(menu.is_visible()); menu.click()
                 self.assertEqual(menu.get_attribute('aria-expanded'),'true')
                 page.keyboard.press('Escape')
@@ -71,14 +73,10 @@ class WebsiteTests(unittest.TestCase):
         page.locator('#f-name').fill('Test User')
         page.locator('#f-email').fill('test@example.invalid')
         page.locator('#f-org').fill('Test SME')
-        page.locator('#f-size').select_option('1–9 people')
-        page.locator('#f-sector').fill('Professional services')
         page.locator('#f-business').fill('A local professional services company.')
         page.get_by_role('button',name='Continue to technology').click()
         self.assertTrue(page.locator('#f-primary').is_visible())
         page.locator('#f-primary').fill('Microsoft Outlook for customer enquiries and Excel for tracking.')
-        page.locator('#f-process').fill('Enquiries are manually copied into Excel.')
-        page.locator('#f-ai').select_option('Not yet')
         page.get_by_role('button',name='Continue to goals').click()
         self.assertTrue(page.locator('#ecosystem-error').is_visible())
         page.get_by_label('Microsoft 365 (Outlook, Teams, SharePoint)').check()
@@ -92,6 +90,8 @@ class WebsiteTests(unittest.TestCase):
         page.get_by_label('I have read the privacy notice.').check()
         page.get_by_role('button',name='Send questionnaire & choose a time').click()
         page.locator('#enquiry-success').wait_for(state='visible')
+        self.assertFalse(page.locator('.progress').is_visible())
+        self.assertFalse(page.locator('#form-intro').is_visible())
         self.assertEqual(len(captured),1)
         self.assertEqual(captured[0]['organisation'],'Test SME')
         self.assertIn('Microsoft',captured[0]['primary_applications'])

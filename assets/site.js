@@ -107,6 +107,8 @@
         if (!result || !result.success) throw new Error('Submission failed');
         submitted=true;
         form.hidden=true;
+        document.getElementById('form-intro').hidden=true;
+        document.querySelector('.progress').hidden=true;
         done.hidden=false;
         done.focus();
       })

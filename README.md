@@ -9,6 +9,7 @@ Static HTML, CSS and JavaScript for Boundverity Technologies Ltd, https://boundv
 - `booking.html`: no-index confirmation/booking handoff for non-JavaScript submissions.
 - `privacy.html`, `terms.html`, `404.html`: legal and error pages.
 - `assets/site.css`, `assets/site.js`: shared design and interactions.
+- `logo-mark.png`: small transparent logo for the header and footer. `logo.png` is the full-size version, used in search data.
 - `sitemap.xml`, `robots.txt`, `CNAME`: crawl and deployment configuration.
 
 ## Preview (does not affect the live website)
